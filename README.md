@@ -1,4 +1,4 @@
-# BACKEND_ROADMAP
+# BACKEND_COURSE
 
 Kho lưu trữ tài liệu và bài tập thực hành **SQL Core** và **Java Core**.
 
