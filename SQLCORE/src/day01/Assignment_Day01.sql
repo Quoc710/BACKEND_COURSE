@@ -29,7 +29,7 @@ create table account (
 );
 
 -- 4. group
-create table groups (
+create table `groups` (
     groups_id int auto_increment primary key,
     groups_name varchar(100) not null unique,
     creator_id int not null,
@@ -44,9 +44,9 @@ create table groups_account (
     account_id int,
     join_date datetime default current_timestamp,
 
-    primary key (group_id, account_id),
+    primary key (groups_id, account_id),
 
-    foreign key (groups_id) references groups(groups_id),
+    foreign key (groups_id) references `groups`(groups_id),
     foreign key (account_id) references account(account_id)
 );
 

@@ -9,12 +9,15 @@ BACKEND_ROADMAP/
 ├── SQLCORE/
 │   ├── docs/               # Đề bài SQL Core
 │   └── src/
-│       └── day01/          # Bài tập SQL Day 01
+│       ├── day01/          # Bài tập SQL Day 01
+│       ├── day03/          # Bài tập SQL Day 03
+│       └── day04/          # Bài tập SQL Day 04
 └── JAVACORE/
     ├── docs/               # Đề bài Java Core
     └── src/
         ├── enums/          # Các enum dùng chung
         ├── entity/         # 11 entity của hệ thống testing_system + SampleData
         ├── day01/          # Bài tập Java Core Day 01
-        └── day02/          # Bài tập Java Core Day 02
+        ├── day02/          # Bài tập Java Core Day 02
+        └── day03/          # Bài tập Java Core Day 03
 ```

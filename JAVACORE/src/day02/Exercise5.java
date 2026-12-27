@@ -181,7 +181,7 @@ public class Exercise5 {
             int choice = readInt();
             if (choice == 1) {
                 Account acc = question5();
-                data.accounts = appendAccount(data.accounts, acc); //thêm account mới acc vào mảng data.accounts, rồi gán lại mảng mới vào data.accounts:
+                data.accounts = appendAccount(data.accounts, acc);
                 System.out.println("Tạo account thành công: " + acc);
                 return;
             } else if (choice == 2) {
