@@ -20,5 +20,8 @@ BACKEND_COURSE/
         ├── entity/         # 11 entity của hệ thống testing_system + SampleData
         ├── day01/          # Bài tập Java Core Day 01
         ├── day02/          # Bài tập Java Core Day 02
-        └── day03/          # Bài tập Java Core Day 03
+        ├── day03/          # Bài tập Java Core Day 03
+        └── day04/          # Bài tập Java Core Day 04 (Exercise 1 -> 5, chưa làm Exercise 6)
 ```
+
+> **Note:** Java Core `day04` hiện đã hoàn thành Exercise 1 → 5, chưa làm Exercise 6.
