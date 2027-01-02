@@ -5,13 +5,14 @@ Kho lưu trữ tài liệu và bài tập thực hành **SQL Core** và **Java C
 ## Cấu trúc thư mục
 
 ```text
-BACKEND_ROADMAP/
+BACKEND_COURSE/
 ├── SQLCORE/
 │   ├── docs/               # Đề bài SQL Core
 │   └── src/
 │       ├── day01/          # Bài tập SQL Day 01
 │       ├── day03/          # Bài tập SQL Day 03
-│       └── day04/          # Bài tập SQL Day 04
+│       ├── day04/          # Bài tập SQL Day 04
+│       └── day05/          # Bài tập SQL Day 05
 └── JAVACORE/
     ├── docs/               # Đề bài Java Core
     └── src/
